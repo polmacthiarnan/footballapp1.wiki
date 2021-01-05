@@ -19,7 +19,7 @@ A video is displayed here which is just some highlights from the premier league 
 ### Pick Your Team Here
 ![](https://user-images.githubusercontent.com/77001290/103678493-7fe1ac80-4f7b-11eb-9629-d46a95e203ac.png)
 ### Choose Player 
-Choose your player by adding player name, player team, player age and player poster. Pick your strongest eleven players that will be showing in the team component.
-![](https://user-images.githubusercontent.com/77001290/103678435-6fc9cd00-4f7b-11eb-89b9-06be7a731ff5.png)
+Choose your player by adding player name, player team, player age and player poster. Pick your strongest eleven players that will be showing in the team component.\
+![](https://user-images.githubusercontent.com/77001290/103678435-6fc9cd00-4f7b-11eb-89b9-06be7a731ff5.png)\
 ### Team Section
 This is where your players are added to the team. They will be displayed using cards with the player name, age, and the team in which they player. The card will contain two buttons, an edit and delete button. When you click edit, you will be brought to a new edit page where you can edit and update the player. If you think that your player is having a bad week, you can take him out by hitting the delete button and replacing him with somebody else
